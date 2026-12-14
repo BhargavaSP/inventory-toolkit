@@ -1,6 +1,6 @@
 # inventory-toolkit
 
-A Python library for classical inventory optimization — ABC-XYZ segmentation, EOQ, safety stock, Monte Carlo simulation.
+A Python library for classical inventory optimization: ABC-XYZ segmentation, EOQ, safety stock, Monte Carlo simulation.
 
 ## Install
 
