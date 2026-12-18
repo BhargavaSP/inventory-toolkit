@@ -15,7 +15,34 @@ def abc_xyz(
     abc_cutoffs: tuple[float, float] = (0.80, 0.95),
     xyz_cutoffs: tuple[float, float] = (0.50, 1.00),
 ) -> pd.DataFrame:
-    """Classify SKUs by revenue Pareto (ABC) and demand variability (XYZ)."""
+    """Classify SKUs by revenue Pareto (ABC) and demand variability (XYZ).
+
+    Parameters
+    ----------
+    df : pd.DataFrame
+        Long-format history with one row per (SKU, period).
+    sku_col, revenue_col, demand_col, period_col : str
+        Column names. Revenue is summed per SKU; demand is used for the
+        coefficient of variation (CV = std / mean, sample std).
+    abc_cutoffs : tuple[float, float], default (0.80, 0.95)
+        Cumulative revenue share boundaries for A and B. A SKU is classed
+        by the cumulative share before it is added.
+    xyz_cutoffs : tuple[float, float], default (0.50, 1.00)
+        CV boundaries: X if CV <= first, Y if CV <= second, else Z.
+
+    Returns
+    -------
+    pd.DataFrame
+        One row per SKU, sorted by revenue descending, with columns
+        [sku_col, 'total_revenue', 'mean_demand', 'cv', 'abc', 'xyz',
+        'segment']. SKUs with zero mean demand get Z.
+
+    Raises
+    ------
+    ValueError
+        On missing columns, empty input, invalid cutoffs, any SKU with
+        fewer than 2 periods, or non-positive total revenue.
+    """
     required = {sku_col, revenue_col, demand_col, period_col}
     missing = required - set(df.columns)
     if missing:
