@@ -1,5 +1,9 @@
 # inventory-toolkit
 
+[![tests](https://github.com/BhargavaSP/inventory-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/BhargavaSP/inventory-toolkit/actions/workflows/tests.yml)
+[![codecov](https://codecov.io/gh/BhargavaSP/inventory-toolkit/graph/badge.svg)](https://codecov.io/gh/BhargavaSP/inventory-toolkit)
+[![docs](https://img.shields.io/badge/docs-mkdocs-blue)](https://bhargavasp.github.io/inventory-toolkit/)
+
 Classical inventory optimization in Python. Six focused functions for ABC-XYZ segmentation, EOQ, safety stock, reorder points, Monte Carlo simulation, and segment-aware forecasting.
 
 Built for supply chain analysts, operations engineers, and researchers who need auditable, textbook-correct implementations without the overhead of a full supply chain suite.
