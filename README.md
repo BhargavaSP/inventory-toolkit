@@ -23,11 +23,11 @@ q = eoq(annual_demand=12_000, order_cost=50, holding_cost=2.5)
 
 # Safety stock for 95% service level
 ss = safety_stock(demand_std=20, lead_time=7, service_level=0.95)
-# -> 87.05 units
+# -> 87.04 units
 
 # Reorder point
 rop = reorder_point(avg_demand=100, lead_time=7, safety_stock_value=ss)
-# -> 787.05 units
+# -> 787.04 units
 ```
 
 ## Functions
@@ -143,7 +143,7 @@ pip install -e ".[dev]"
 pytest -v
 ```
 
-62 tests covering all functions. Target coverage 80%+.
+63 tests covering all functions. Target coverage 80%+.
 
 ## License
 

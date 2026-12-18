@@ -7,3 +7,5 @@ dist/
 *.egg-info/
 .venv/
 .DS_Store
+.cache/
+site/

@@ -37,9 +37,14 @@ dev = [
     "pytest>=7.0",
     "pytest-cov>=4.0",
 ]
+docs = [
+    "mkdocs-material>=9.5",
+    "mkdocstrings[python]>=0.26",
+]
 
 [project.urls]
-Homepage = "https://github.com/BhargavaSP/inventory-toolkit"
+Homepage = "https://bhargavasp.github.io/inventory-toolkit/"
+Documentation = "https://bhargavasp.github.io/inventory-toolkit/"
 Repository = "https://github.com/BhargavaSP/inventory-toolkit"
 Issues = "https://github.com/BhargavaSP/inventory-toolkit/issues"
 

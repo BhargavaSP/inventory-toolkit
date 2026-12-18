@@ -6,7 +6,7 @@ from inventory_toolkit.segmentation import abc_xyz
 from inventory_toolkit.simulation import monte_carlo
 from inventory_toolkit.forecasting import forecast_segment
 
-__version__ = "0.6.0"
+__version__ = "0.7.0"
 
 __all__ = [
     "eoq",
