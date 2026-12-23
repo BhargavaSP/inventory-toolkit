@@ -1,5 +1,6 @@
 # inventory-toolkit
 
+[![PyPI](https://img.shields.io/pypi/v/inventory-toolkit)](https://pypi.org/project/inventory-toolkit/)
 [![tests](https://github.com/BhargavaSP/inventory-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/BhargavaSP/inventory-toolkit/actions/workflows/tests.yml)
 [![codecov](https://codecov.io/gh/BhargavaSP/inventory-toolkit/graph/badge.svg)](https://codecov.io/gh/BhargavaSP/inventory-toolkit)
 [![docs](https://img.shields.io/badge/docs-mkdocs-blue)](https://bhargavasp.github.io/inventory-toolkit/)
